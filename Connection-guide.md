@@ -1,7 +1,5 @@
 Once you've installed the gallery, it needs to be connected to your PhotoPrism library server. The gallery can be connected to both public and private libraries and supports extra authentication methods such as HTTP basic auth and mutual TLS (mTLS).
 
-<img src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/bc997dc6-07be-4777-a7f9-c6ee8c748970" width=200 alt="The connection screen "/>
-
 ## Library root URL
 The main parameter you need to enter is the library root URL. This is the main part of its website address. On the following example, the root URL is highlighted in yellow:
 
