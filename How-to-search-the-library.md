@@ -55,7 +55,7 @@ If you don't bother with albums and don't want them on the search screen, you ca
 <img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/532006db-188a-4461-8507-cf1adb3a073e" />
 
 ## File types
-You search for the content of only certain file types. Click the required types and apply the search by clicking the "Apply" button.
+You can search for the content of only certain file types. Click the required types and apply the search by clicking the "Apply" button.
 
 <img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/9cb104ad-9e2e-431e-8d72-9f33ad59a1d6" />
 <br>
