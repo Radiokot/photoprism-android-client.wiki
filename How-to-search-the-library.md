@@ -14,11 +14,13 @@ You can enter your custom query with [PhotoPrism search filters] into the input 
 
 ## People
 If you have face recognition enabled in your library, people and new faces are shown on the search screen.
-Click the person and apply the search by clicking the "Apply" button to get photos with them. If you select multiple people, you only get photos where they all are present.
+Click the person and apply the search by clicking the "Apply" button to get photos with them. If you select multiple people, you only get photos where **all of them** are present.
 
 <img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/03c11756-37ce-452e-986d-b55c722f2eed" />
 <br>
 <img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/691056dc-f463-4222-91fe-97ac782b17b5" />
+
+>_**💡** To get photos with any people, enter the `face:yes` query without selecting anyone._
 
 In the people list, favorite named people go first, and the new unnamed faces follow them. 
 
