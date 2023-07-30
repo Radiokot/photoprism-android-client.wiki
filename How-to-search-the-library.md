@@ -3,7 +3,7 @@ The gallery has configurable search allowing to filter the library content by cu
 <img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/2efd0c67-0965-4b84-a73b-e9d4413f36fc" />
 
 ## Custom query
-You can enter your custom query with [PhotoPrism search filters](https://docs.photoprism.app/user-guide/search/filters/) into the input field at the top of the search screen. To apply the search, click the "Apply" button at the bottom or the "Go" button on your keyboard.
+You can enter your custom query with [PhotoPrism search filters] into the input field at the top of the search screen. To apply the search, click the "Apply" button at the bottom or the "Go" button on your keyboard.
 
 <img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/973709c8-1061-42a5-956b-09454eba7479" />
 <br>
@@ -49,3 +49,31 @@ If you don't bother with albums and don't want them on the search screen, you ca
 
 <img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/532006db-188a-4461-8507-cf1adb3a073e" />
 
+## File types
+You search for the content of only certain file types. Click the required types and apply the search by clicking the "Apply" button.
+
+<img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/9cb104ad-9e2e-431e-8d72-9f33ad59a1d6" />
+<br>
+<img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/61a53bc7-7d5a-4dea-84eb-f95c2335a716" />
+
+If the gallery is launched to pick content for another app, like Gmail, the available file types may be limited according to the requesting app capabilities.
+
+<img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/c5c0977c-7823-4ce9-8f44-af4652c20115" />
+
+## Private content
+By default, the gallery doesn't show private content (nudity, photos under the review or manually marked as private). To get the private content along with the public one, click the "Include private content" checkbox and apply the search by clicking the "Apply" button.
+
+<img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/91445937-a1e2-43a5-8aa3-a211bd8d2ac7" />
+
+## Save your search configuration
+The [Search bookmarks] feature allows saving your search configurations and apply them later with a click.
+
+<img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/e0131dea-dae3-4393-ab97-a18044130f54" />
+
+## External resources
+- [PhotoPrism search filters]
+- [PhotoPrism face recognition](https://docs.photoprism.app/user-guide/organize/people/)
+- [Search bookmarks]
+
+[PhotoPrism search filters]: https://docs.photoprism.app/user-guide/search/filters/
+[Search bookmarks]: https://github.com/Radiokot/photoprism-android-client/wiki/How-to-use-search-bookmarks/
