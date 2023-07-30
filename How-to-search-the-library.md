@@ -75,5 +75,5 @@ The [Search bookmarks] feature allows saving your search configurations and appl
 - [PhotoPrism face recognition](https://docs.photoprism.app/user-guide/organize/people/)
 - [Search bookmarks]
 
-[PhotoPrism search filters]: https://docs.photoprism.app/user-guide/search/filters/
+[PhotoPrism search filters]: https://github.com/photoprism/photoprism-docs/blob/master/docs/user-guide/search/filters.md#filter-reference
 [Search bookmarks]: https://github.com/Radiokot/photoprism-android-client/wiki/How-to-use-search-bookmarks/
