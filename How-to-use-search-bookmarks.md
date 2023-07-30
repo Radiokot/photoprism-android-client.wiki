@@ -1,4 +1,4 @@
-Search bookmarks allow saving your search configurations and apply them later with a click. Bookmarks are stored locally, in the app, and do not rely on PhotoPrism server.
+Search bookmarks allow saving your [search configurations](https://github.com/Radiokot/photoprism-android-client/wiki/How-to-search-the-library) and apply them later with a click. Bookmarks are stored locally, in the app, and do not rely on PhotoPrism server.
 
 ## Add a bookmark
 To add a bookmark, once your search is applied, click the "Bookmark" button in the right corner of the search bar.
