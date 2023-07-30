@@ -1,6 +1,7 @@
 The gallery has configurable search allowing to filter the library content by custom queries, people, albums, folders and various file types. To open the search, click the search bar at the top of the gallery screen.
 
 <img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/2efd0c67-0965-4b84-a73b-e9d4413f36fc" />
+<img width=125 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/0e5403b0-a9ac-40f4-9d73-7730fcef99db" />
 
 ## Custom query
 You can enter your custom query with [PhotoPrism search filters] into the input field at the top of the search screen. To apply the search, click the "Apply" button at the bottom or the "Go" button on your keyboard.
