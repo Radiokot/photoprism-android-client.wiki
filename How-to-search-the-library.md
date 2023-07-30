@@ -20,11 +20,11 @@ Click the person and apply the search by clicking the "Apply" button to get phot
 <br>
 <img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/691056dc-f463-4222-91fe-97ac782b17b5" />
 
->_**💡** To get photos with any people, enter the `face:yes` query without selecting anyone._
+>💡 _To get photos with any people, enter the `face:yes` query without selecting anyone._
 
 In the people list, favorite named people go first, and the new unnamed faces follow them. 
 
->_**💡** To make someone always appear at the beginning of the people list, go to the "People" section of the PhotoPrism web app and star the person._
+>💡 _To make someone always appear at the beginning of the people list, go to the "People" section of the PhotoPrism web app and star the person._
 
 If you don't see new faces, this is probably because you don't have enough photos with them. Either upload more photos or go to the "People" section of the PhotoPrism web app, click "Show all new faces" under the "New" tab and manually name the found faces through the photo edit form.
 
