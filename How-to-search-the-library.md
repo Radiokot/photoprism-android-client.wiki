@@ -22,7 +22,7 @@ Click the person and apply the search by clicking the "Apply" button to get phot
 
 In the people list, favorite named people go first, and the new unnamed faces follow them. 
 
-_**💡** To make someone always appear at the beginning of the people list, go to the "People" section of the PhotoPrism web app and star the person._
+>_**💡** To make someone always appear at the beginning of the people list, go to the "People" section of the PhotoPrism web app and star the person._
 
 If you don't see new faces, this is probably because you don't have enough photos with them. Either upload more photos or go to the "People" section of the PhotoPrism web app, click "Show all new faces" under the "New" tab and manually name the found faces through the photo edit form.
 
@@ -43,7 +43,7 @@ Click the album and apply the search by clicking the "Apply" button to only get 
 
 In the albums list, favorite albums and folders go first, and the rest follow them, ordered by the last update time. 
 
-_**💡** To make some album or folder always appear at the beginning of the albums list, go to the "Albums" or "Folders" section of the PhotoPrism web app and star the item._
+>_**💡** To make some album or folder always appear at the beginning of the albums list, go to the "Albums" or "Folders" section of the PhotoPrism web app and star the item._
 
 ### Disable the album search
 If you don't bother with albums and don't want them on the search screen, you can disable it.
