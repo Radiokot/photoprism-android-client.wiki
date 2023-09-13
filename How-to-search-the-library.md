@@ -22,7 +22,7 @@ Click the person and apply the search by clicking the "Apply" button to get phot
 
 >💡 _To get photos with any people, enter the `face:yes` query without selecting anyone._
 
-In the people list, favorite named people go first, and the new unnamed faces follow them. 
+In the people list, favorite named people go first, and the rest are ordered by number of photos. 
 
 >💡 _To make someone always appear at the beginning of the people list, go to the "People" section of the PhotoPrism web app and star the person._
 
@@ -43,7 +43,7 @@ Click the album and apply the search by clicking the "Apply" button to only get 
 <br>
 <img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/e10be69b-4c9d-45b7-9961-87546c78bc43" />
 
-In the albums list, favorite albums and folders go first, and the rest follow them, ordered by the last update time. 
+In the albums list, favorite albums and folders go first, and the rest are ordered alphabetically. 
 
 >_**💡** To make some album or folder always appear at the beginning of the albums list, go to the "Albums" or "Folders" section of the PhotoPrism web app and star the item._
 
