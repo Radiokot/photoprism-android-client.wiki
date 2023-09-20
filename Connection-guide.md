@@ -1,7 +1,7 @@
 Once you've installed the gallery, it needs to be connected to your PhotoPrism library server. The gallery can be connected to both public and private libraries and supports extra authentication methods such as HTTP basic auth and mutual TLS (mTLS).
 
 ## Library root URL
-The main parameter you need to enter is the library root URL. This is the main part of its website address. On the following example, the root URL is highlighted in yellow:
+The main parameter you need to enter is the library root URL. This is the main part of its website address before the `/library` part. On the following example, the root URL is highlighted in yellow:
 
 <img src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/acfdea33-3b3b-4997-a60a-32456081a15c" width=400 alt="Example"/>
 
@@ -14,7 +14,7 @@ The following examples show possible URLs for various use-cases:
 ### Examples of valid URLs:
 - `http://10.0.0.125:2342` – if you have no hostname and/or use a custom port
 - `http://photoprism.local` – if you have a hostname
-- `https://myserver.io/photoprism` – if your library is accessible at a non-root path
+- `https://myserver.io/ingress/photoprism` – if your library is accessible at a non-root path, for example, when using Home Assistant
 - `https://prism.myserver.io` – if your library is accessible at a subdomain
 - `https://username:password@myserver.io/photoprism` – if your library requires HTTP basic auth
 
@@ -37,6 +37,6 @@ Learn more about use of client certificates from a [detailed mTLS guide](https:/
 
 ## Common errors
 - `URL format is incorrect. Make sure it contains the protocol` – you have to explicitly specify the `https://` or `http://` prefix for your [libary root URL](#library-root-url) in order for the gallery app to know whether to use a secure connection. For example, change `192.168.100.122:2342` to `http://192.168.100.122:2342`.
-- `Library is not accessible: HTTP 404` – a PhotoPrism library can't be found under the URL you've entered. Check if the library is accessible from a phone browser with the same URL.
+- `Library is not accessible: HTTP 404` – a PhotoPrism library can't be found under the URL you've entered. Check if the library is accessible from a phone browser with the same URL. If redirects occur in the browser, use the final URL from the address bar.
 - `Library is not accessible: JSON format exception` – it is most likely that you use a proxy (Nginx, Cloudflare, Traefic, etc.) which is not properly configured or can't reach your library server, therefore returning an HTML error page to calls expected to contain JSON. Check if the library is accessible from a phone browser with the same URL. If you use Cloudflare, make sure it doesn't require solving captcha or enforce Tunnel authentication.
 - `Library is not accessible: SSL exception` – the app can't establish a secure connection to your library because of SSL misconfiguration. There may not be a corresponding root certificate on the phone, or the server certificate chain may be incomplete, or you've specified the wrong port in the library root URL. Check if the library is accessible from a phone browser with the same URL. Then run an online [SSL check](https://www.geocerts.com/ssl-checker), which may also point out the issue.
