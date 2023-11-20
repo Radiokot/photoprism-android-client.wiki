@@ -1,5 +1,6 @@
 Once you've installed the gallery, it needs to be connected to your PhotoPrism library server. The gallery can be connected to both public and private libraries and supports extra authentication methods such as HTTP basic auth and mutual TLS (mTLS). 
-[Common errors](#common-errors) are listed at the bottom.
+
+⚠ [Common errors](#common-errors) are listed at the bottom.
 
 ## Library root URL
 The main parameter you need to enter is the library root URL. This is the main part of its website address before the `/library` part. On the following example, the root URL is highlighted in yellow:
