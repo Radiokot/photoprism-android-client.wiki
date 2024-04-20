@@ -1,6 +1,9 @@
+> ⚠️ Before following the guide, make sure to install your CA certificate first. 
+Android won't let you connect to a server with a certificate signed by an unknown authority.
+
+
 On Android 6 and higher, you can select your client certificate on the connection screen. 
-It must be installed on your device as a "VPN and apps" certificate. 
-If you use a self-signed certificate for your server, you'll also have to install your own CA certificate.
+It must be installed on your device as a "VPN and apps" certificate.
 
 Bundle your client certificate and its private key into a PKCS 12 file with the following commands:
 ```bash
