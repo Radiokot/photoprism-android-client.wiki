@@ -1,6 +1,7 @@
 ## Connection
 - [How to connect](https://github.com/Radiokot/photoprism-android-client/wiki/Connection-guide)
 - [How to use mutual TLS (mTLS)](https://github.com/Radiokot/photoprism-android-client/wiki/How-to-connect-to-a-library-with-mTLS-(mutual-TLS)-auth%3F)
+- [How to issue your own TLS certificates](https://gist.github.com/Radiokot/092dfa1bc480ae8209cb6f48dabe1904)
 
 ## Usage
 - [How to search the library](https://github.com/Radiokot/photoprism-android-client/wiki/How-to-search-the-library)
