@@ -1,4 +1,4 @@
-Once you've installed the gallery, it needs to be connected to your PhotoPrism library server. The gallery can be connected to both public and private libraries and supports extra authentication methods such as HTTP basic auth and mutual TLS (mTLS). 
+Once you've installed the gallery, it needs to be connected to your PhotoPrism library server. The gallery can be connected to both public and private libraries and supports extra authentication methods such as HTTP basic auth, mutual TLS (mTLS) or SSO (Authelia, Cloudflare Access, etc.). 
 
 ⚠ [Common errors](#common-errors) are listed at the bottom.
 
