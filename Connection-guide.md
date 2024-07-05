@@ -7,7 +7,7 @@ The main parameter you need to enter is the library root URL. This is the main p
 
 <img src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/acfdea33-3b3b-4997-a60a-32456081a15c" width=400 alt="Example"/>
 
-When you copy or manually type the root URL, make sure to include `http://` or `https://` part as well – this is important for the gallery app to know whether to use a secure connection.
+When you copy or manually type the root URL, make sure to **include** `http://` or `https://` part as well – this is important for the gallery app to know whether to use a secure connection.
 
 If your library is accessible from a phone browser, then the gallery app should connect just fine. Note that if your server is only accessible from a local network, e.g. within your home Wi-Fi, the phone must be connected to the same network. Also, if you use a self-signed SSL certificate for your library, it must be installed to the phone as well.
 
