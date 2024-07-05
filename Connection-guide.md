@@ -37,6 +37,9 @@ Otherwise, leave the field empty.
 
 Learn more about use of client certificates from a [detailed mTLS guide](https://github.com/Radiokot/photoprism-android-client/wiki/How-to-connect-to-a-library-with-mTLS-(mutual-TLS)-auth%3F). 
 
+## SSO
+If the gallery detects that a proxy (Authelia, Cloudflare Access, etc.) prevents access to the library by redirecting to a web page, the page will be shown in the internal browser. Authenticate there and once you are redirected back to PhotoPrism – the gallery catches it, saves the cookies and proceeds with the connection.
+
 ## Common errors
 
 - PhotoPrism login page appears – you've probably included the unnecessary `/library/...` part to your [libary root URL](#library-root-url). Remove it and try again.
