@@ -3,9 +3,9 @@ Once you've installed the gallery, it needs to be connected to your PhotoPrism l
 ⚠ [Common errors](#common-errors) are listed at the bottom.
 
 ## Library root URL
-The main parameter you need to enter is the library root URL. This is the main part of its website address **before** the `/library` part. On the following example, the root URL is highlighted in yellow:
+The main parameter you need to enter is the library root URL. This is the main part of its website address **before** the `/library/...` part. On the following example, the root URL is highlighted in blue:
 
-<img src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/acfdea33-3b3b-4997-a60a-32456081a15c" width=400 alt="Example"/>
+<img src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/8402abd4-f111-4483-af62-66eec3a805df" width=400 alt="Example"/>
 
 When you copy or manually type the root URL, make sure to **include** `http://` or `https://` protocol part as well – this is important for the gallery app to know whether to use a secure connection.
 
