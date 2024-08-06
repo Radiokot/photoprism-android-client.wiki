@@ -2,7 +2,7 @@
 
 <img src="https://github.com/user-attachments/assets/3b4b2b2f-c481-4834-a5ea-ae5f6d9d02c0" width=320 />
 
-For each widget, you can configure the shape and search query to pick photos from. 
+For each widget, you can configure the shape and [search query](https://github.com/Radiokot/photoprism-android-client/wiki/How-to-search-the-library) to pick photos from. 
 For example, you can only see photos with particular people, or from a particular album, or only those having landscape orientation.
 
 <p>
