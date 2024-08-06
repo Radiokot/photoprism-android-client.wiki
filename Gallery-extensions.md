@@ -17,4 +17,4 @@ See random photos from your library on the home screen
 
 ---
 
-*To acquire the extension, please, visit the Extensions section in the gallery preference. If you've installed the app from Google Play, please, use the Help option on the key activation screen to contact me.*
+*To acquire the extension, please, visit the Extensions section in the gallery preferences. If you've installed the app from Google Play, please, use the Help option on the key activation screen to contact me.*
