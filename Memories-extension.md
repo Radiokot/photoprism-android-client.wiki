@@ -1,4 +1,7 @@
-<img src="https://github.com/user-attachments/assets/0abbae0a-64c9-411d-a2e7-fe2c3d6d514a" width=600 />
+<p> 
+<img src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/1c1ad338-da36-4023-84a8-77dd2b6b5e25" width=320/>
+<img src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/349dde1a-d22f-45bc-9e75-be91c0ba1eea" width=231 />
+</p>
 
 **Memories** extension brings you a daily collection of photos and videos from the same day in past years. 
 The gallery searches for memories once a day in the morning. 
