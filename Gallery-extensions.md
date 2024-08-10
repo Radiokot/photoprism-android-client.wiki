@@ -15,7 +15,7 @@ Get a daily collection of photos and videos from the same day in past years
 
 <br>
 
-[<img src="https://github.com/user-attachments/assets/1287df09-3d76-450d-b411-d883458f80cb" width=250 /> <br> **Photo frame widget**](https://github.com/Radiokot/photoprism-android-client/wiki/Photo-frame-widget-extension)
+[<img src="https://github.com/user-attachments/assets/32d4d3c1-dae1-4368-bbe7-625c833525f0" width=250 /> <br> **Photo frame widget**](https://github.com/Radiokot/photoprism-android-client/wiki/Photo-frame-widget-extension)
 
 See random photos from your library on the home screen
 
