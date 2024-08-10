@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/32d4d3c1-dae1-4368-bbe7-625c833525f0" width=320 />
+
 **Photo frame widget** shows random photos from your library on the home screen. It is updated once every few hours. 
 
 <img src="https://github.com/user-attachments/assets/3b4b2b2f-c481-4834-a5ea-ae5f6d9d02c0" width=320 />
