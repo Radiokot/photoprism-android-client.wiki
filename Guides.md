@@ -6,6 +6,7 @@
 ## Usage
 - [How to search the library](https://github.com/Radiokot/photoprism-android-client/wiki/How-to-search-the-library)
 - [How to use search bookmarks](https://github.com/Radiokot/photoprism-android-client/wiki/How-to-use-search-bookmarks)
+- [What are extensions](https://github.com/Radiokot/photoprism-android-client/wiki/Gallery-extensions)
 
 ## Any questions?
 Don't hesitate to ask for help in the [Q&A discussions](https://github.com/Radiokot/photoprism-android-client/discussions/categories/q-a)
