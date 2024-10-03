@@ -28,6 +28,10 @@ The following examples show possible URLs for various use-cases:
 
 If you connect to your private library, enter the username and the password you use to access the website.
 
+If you'd like to use a specific app password, make sure to set it up with the "Full access" level. Then use this password in combination with your admin username to connect:
+
+<img src="https://github.com/user-attachments/assets/f3290781-396a-4f90-8cf2-f4803e30e4ac" width=400 alt="Apps and devices"/>
+
 You can also connect to a public library, such as [PhotoPrism public demo](https://demo.photoprism.app/) `https://demo.photoprism.app`, to test the app first. In this case, leave the username and the password fields empty.
 
 ## Client certificate
@@ -38,6 +42,8 @@ Learn more about use of client certificates from a [detailed mTLS guide](https:/
 
 ## SSO
 If the gallery detects that a proxy (Authelia, Cloudflare Access, etc.) prevents access to the library by redirecting to a web page, the page will be shown in the internal browser. Authenticate there and once you are redirected back to PhotoPrism – the gallery catches it, saves the cookies and proceeds with the connection.
+
+In case you use PhotoPrism+OIDC, you must create a dedicated app password for the gallery with the "Full access" level and then use it in combination with your admin username to connect.
 
 ## Common errors
 
