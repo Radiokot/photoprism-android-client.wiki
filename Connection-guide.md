@@ -1,6 +1,8 @@
 Once you've installed the gallery, it needs to be connected to your PhotoPrism library server. The gallery can be connected to both public and private libraries and supports extra authentication methods such as HTTP basic auth, mutual TLS (mTLS) or SSO (Authelia, Cloudflare Access, etc.). 
 
-⚠️ [Common errors](#common-errors) are listed at the bottom.
+⚠️ The gallery doesn't work with PhotoPrism default TLS
+
+⚠️ [Common errors](#common-errors) are listed at the bottom
 
 ## Library root URL
 The main parameter you need to enter is the library root URL. This is the address you use to access your library from a browser. It is **not** the WebDAV URL. On the following example, the root URL is highlighted in blue:
@@ -55,4 +57,4 @@ In case you use PhotoPrism+OIDC, you must create a dedicated app password for th
 
 - `Library is not accessible: JsonParseException` or `Library is not accessible: ProxyBlockingAccessException` – it is most likely that you use a proxy (Nginx, Cloudflare, Traefic, etc.) which is not properly configured or can't reach your library server, therefore returning an HTML error page to calls expected to contain JSON. Check if the library is accessible from a phone browser with the same URL. If you use Cloudflare, make sure it doesn't require solving captcha or enforce Tunnel authentication.
 
-- `Library is not accessible: SSL exception` – the app can't establish a secure connection to your library because of SSL misconfiguration. There may not be a corresponding root certificate on the phone, or the server certificate chain may be incomplete, or you've specified the wrong port in the library root URL. Check if the library is accessible from a phone browser with the same URL. Then run an online [SSL check](https://www.geocerts.com/ssl-checker), which may also point out the issue. **If you use a self-signed certificate, follow [this checklist](https://github.com/Radiokot/photoprism-android-client/issues/130#issuecomment-1962339179). The app won't work with PhotoPrism default TLS**
+- `Library is not accessible: SSL exception` – the app can't establish a secure connection to your library because of SSL misconfiguration. There may not be a corresponding root certificate on the phone, or the server certificate chain may be incomplete, or you've specified the wrong port in the library root URL. Check if the library is accessible from a phone browser with the same URL. Then run an online [SSL check](https://www.geocerts.com/ssl-checker), which may also point out the issue. **If you use a self-signed certificate, follow [this checklist](https://github.com/Radiokot/photoprism-android-client/issues/130#issuecomment-1962339179). The gallery doesn't work with PhotoPrism default TLS**
