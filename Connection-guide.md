@@ -3,7 +3,7 @@ Once you've installed the gallery, it needs to be connected to your PhotoPrism l
 ⚠️ [Common errors](#common-errors) are listed at the bottom.
 
 ## Library root URL
-The main parameter you need to enter is the library root URL. This is the main part of its website address **before** the `/library/...` part. On the following example, the root URL is highlighted in blue:
+The main parameter you need to enter is the library root URL. This is the address you use to access your library from a browser. It is **not** the WebDAV URL. On the following example, the root URL is highlighted in blue:
 
 <img src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/8402abd4-f111-4483-af62-66eec3a805df" width=400 alt="Example"/>
 
@@ -23,7 +23,6 @@ The following examples show possible URLs for various use-cases:
 ### Examples of invalid URLs:
 - `10.0.0.125:2342` – missing the protocol, must be `http://10.0.0.125:2342`
 - `https://admin@prism.local/originals/` – WebDAV URL, must be `https://prism.local`
-- `https://prism.myserver.io/library/browse` – Web app "Search" page, must be `https://prism.myserver.io`
 
 ## Credentials
 
