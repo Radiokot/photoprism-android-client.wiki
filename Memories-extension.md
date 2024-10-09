@@ -2,6 +2,7 @@
 
 **Memories** extension brings you a daily collection of photos and videos from the same day in past years. 
 The gallery searches for memories once a day in the morning. Found memories are shown as cards on top of the gallery main screen.
+You can delete memories by long pressing them.
 
 <img src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/349dde1a-d22f-45bc-9e75-be91c0ba1eea" width=320/>
 
