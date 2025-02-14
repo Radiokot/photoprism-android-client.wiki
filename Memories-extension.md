@@ -10,6 +10,8 @@ In the extension preferences, you can enable sending a notification whenever new
 
 <img src="https://github.com/user-attachments/assets/3fd57531-7006-4bb7-b7f2-fe4de1170477" width=320/>
 
+It is also possible to configure how many photos and videos to include into a memory. By default, it is up to 6.
+
 ---
 
 This extension is **$2**, or free for sponsors and contributors from GitHub.
