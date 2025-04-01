@@ -6,11 +6,10 @@ You can delete memories by long pressing them.
 
 <img src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/349dde1a-d22f-45bc-9e75-be91c0ba1eea" width=320/>
 
-In the extension preferences, you can enable sending a notification whenever new memories are found.
-
-<img src="https://github.com/user-attachments/assets/3fd57531-7006-4bb7-b7f2-fe4de1170477" width=320/>
-
-It is also possible to configure how many photos and videos to include into a memory. By default, it is up to 6.
+In the gallery extension preferences, there are few options for Memories:
+- Enable a notification whenever new memories are found
+- Set how many photos and videos to include into a memory. By default, it is up to 6
+- Choose which people should be shown in the memories and which shouldn't. By default, everyone is shown
 
 ---
 
