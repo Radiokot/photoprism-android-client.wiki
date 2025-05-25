@@ -1,7 +1,7 @@
 Gallery extensions are extra features of the app which can be acquired individually, each at its own small price.
 They are activated by perpetual offline license keys – no accounts and subscriptions required. 
 
-Extensions won't ever be sold through Google Play or credit card checkout, and the Play version of the gallery will never have the extension store – only the key activation, just like it is done in [apps by FUTO](https://futo.org/). This is an experiment with an ecosystem-independent tax-free way for developers to sell app features as a product, and for users to buy what they need and thus support the development.
+Extensions won't ever be sold through Google Play or credit card checkout, and the Play version of the gallery will never have the extension catalog – only the key activation, just like it is done in [apps by FUTO](https://futo.org/). This is an experiment with an ecosystem-independent tax-free way for developers to sell app features as a product, and for users to buy what they need and thus support the development.
 
 Extensions are free for [sponsors](https://github.com/Radiokot/photoprism-android-client?tab=readme-ov-file#sponsors) and contributors from GitHub.
 
