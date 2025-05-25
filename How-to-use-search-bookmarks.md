@@ -18,6 +18,12 @@ Click on a bookmark and the search will be applied.
 
 <img width=320 src="https://github.com/Radiokot/photoprism-android-client/assets/5675681/e0131dea-dae3-4393-ab97-a18044130f54" />
 
+You can also access bookmarks by long pressing the gallery icon in the launcher.
+
+>💡 _Drag a bookmark shortcut to your home screen to be able to quickly open the gallery at a particular bookmark._
+
+<img width=320 src="https://github.com/user-attachments/assets/51411000-d910-4423-a383-393a4a85136e" />
+
 ## Reorder bookmarks
 New bookmarks are added to the beginning of the bookmarks list. You can manually put a bookmark elsewhere by long pressing and dragging it to the desired location.
 
